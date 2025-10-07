@@ -1,0 +1,312 @@
+
+  .main-header button{
+    animation: pulse 1.2s ease infinite;
+  }
+  @keyframes pulse {
+    0% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.05);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+  
+  .nav-link {
+    color: grey;
+    font-weight: bold;
+  }
+  
+
+  
+  .main-header a:hover {
+    color: black;
+  }
+  .main-header .btn{
+    background-color: greenyellow;
+  }
+
+  .hero-sec { background-image: url(images/bg.jfif);
+  background-size: 100% 100%;
+  height: 100%;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.hero-sec h1{
+    color: black;
+}
+.hero-sec p {
+  color: black;
+}
+.hero-sec .btn{
+    background-color: greenyellow;
+    color: white;
+}
+.content h4{
+    text-align: center;
+    line-height: 30px;
+}
+.content .box{
+    border: 5px solid greenyellow;
+ display: flex;
+    justify-content: center;
+    border-radius: 20px;
+}
+.content .text-data{
+    text-align: center;
+}
+.about-sec { background-image: url(images/back.webp);
+    background-size: 100% 100%;
+    height: 100%;
+margin-top: 20px;
+  }
+  .about-sec .about-text{
+text-align: center;
+    background: rgba(237, 235, 253, 0.8);
+        padding-top: 60px;
+    padding-bottom: 60px; 
+  }
+  .about-text li{
+    list-style: none;
+    text-align: start;
+  }
+  .about-text .btn{
+    background-color: greenyellow;
+    color: white;
+
+  }
+
+  .offer {
+    background-color: rgb(3, 31, 3);
+    color: white;
+    margin-top: 100px;
+  }
+  
+  .offer h1 {
+   text-align: center;
+   color: yellowgreen;
+   font-weight: bold;
+padding-top: 50px;
+  
+  }
+  .offer .img{
+    display: flex;
+    justify-content: center;
+  }
+  .review-box {
+    position: relative;
+    top: 200px;
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+
+  }
+  
+  .review-box .review-text {
+    padding: 20px 20px 20px 20px;
+    color: black;
+
+  }
+  .offer .btn{
+    background-color: greenyellow;
+    color: white;
+
+margin: 10px 10px 10px 10px;
+  }
+  .info{
+    margin-top: 250px;
+    padding-top: 40px;
+  }
+  .info-text{
+    background-color: rgb(3, 31, 3);
+    color: white;
+
+    padding: 80px 100px 80px 100px;
+  }
+  .info-text h1{
+    color: greenyellow;
+    text-align: center;
+  }
+  .info-text p{
+ font-size: 25px;
+  }
+  .info-text h6{
+   font-size: 30px;
+  }
+  .info-text .btn{
+    background-color: greenyellow;
+    color: white;
+
+  }
+  
+
+  .review {
+    background-color: #EAEBF0;
+    border-radius: 1px;
+    margin-top: 5px;
+    padding: 100px 25px;
+    border-radius: 10px;
+    font-family: "Sora", sans-serif;
+    position: relative;
+  }
+  
+  .review h2 {
+    font-weight: bold;
+  }
+  
+  .review p {
+    color: red;
+  }
+  
+  .review small {
+    font-size: small;
+  
+  }
+  
+  .review span {
+    color: #FF9900;
+  }
+  
+  #exampleFormControlTextarea1 {
+    resize: none;
+  }
+  
+  .slide-image {
+    text-align: center;
+  }
+  
+  .slide-image img {
+    display: inline-block !important;
+  }
+  
+  .review::before {
+    content: '';
+    background-image: url(../Images/comma.png);
+    display: block;
+    width: 67px;
+    height: 57px;
+    color: red;
+    position: absolute;
+    right: 33px;
+    top: 30px;
+  }
+  
+  .review::after {
+    content: '';
+    background-image: url(../Images/Group.png);
+    display: block;
+    width: 67px;
+    height: 57px;
+    margin-top: 20px;
+  }
+  
+
+
+
+ 
+  /* Default slide */
+  .center-slider .slick-slide{
+    color: #FFF;
+    height: 200px;
+    margin: 0 15px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: scale(0.8);
+    transition: all 0.4s ease-in-out;
+  }
+  .center-slider .slick-slide,
+  .center-slider .slick-slide[aria-hidden="true"]:not(.slick-cloned) ~ .slick-cloned[aria-hidden="true"] {
+    transform: scale(0.8, 0.8);
+    transition: all 0.4s ease-in-out;
+  }
+  
+  /* Active center slide (You can change anything here for cenetr slide)*/
+  .center-slider .slick-center,
+  .center-slider .slick-slide[aria-hidden="true"]:not([tabindex="-1"]) + .slick-cloned[aria-hidden="true"] {
+    transform: scale(1.1);
+
+  }
+  .center-slider .slick-current.slick-active{
+    transform: scale(1.1);
+
+  }
+  
+  .slick-next, .slick-prev{
+    z-index: 5;
+  }
+  .slick-next{
+    right: 15px;
+  }
+  .slick-prev{
+    left: 15px;
+  }
+  .slick-next:before, .slick-prev:before{
+    color: #000;
+    font-size: 26px;
+  }
+
+  .slick-slide {
+    transform: scale(0.8);
+    transition: all 0.4s ease-in-out;
+    padding: 40px 0;
+  }
+  
+  
+  .slick-slide img {
+    max-width: 100%;
+    transition: all 0.4s ease-in-out;
+  }
+  
+  .slick-center {
+    transform: scale(1.1);
+  }
+  .slider-text {
+    text-align: center;
+    margin-top: 50px;
+    font-weight: bold;
+  }
+  .slider-text h1{
+    color: greenyellow;
+  }
+ .final{
+  padding-top: 70px;
+  background-color: gray;
+  color: white;
+  font-size: 20px;
+ }
+ .final p{
+  margin-top: 40px;
+ }
+ .final h1{
+  color: yellowgreen;
+  text-align: center;
+ }
+ .final form label{
+  color: yellowgreen;
+  font-weight: bold;
+ }
+ .final form input{
+  border-radius: 10px;
+  border: 2px solid white;
+  width: 100%;
+  height: 40px;
+ }
+ .final form textarea{
+  resize: none;
+ }
+ .final .btn{
+  background-color: greenyellow;
+  color: black;
+  font-weight: bold;
+  padding: 10px 40px 10px 40px;
+ }
+ .copy{
+  color: greenyellow;
+  text-align: center;
+ }
+
+ 
